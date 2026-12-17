@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2777c9d36d45dc88",
+  "generatedAt": "2026-12-17T07:52:33.752Z",
+  "sources": [
+    {
+      "id": "tcgdex",
+      "name": "TCGdex",
+      "url": "https://tcgdex.net",
+      "license": "MIT (base de données)"
+    }
+  ],
+  "attribution": "Données de cartes : TCGdex (https://tcgdex.net), licence MIT. Les noms, images et marques Pokémon appartiennent à The Pokémon Company, Nintendo, Creatures et GAME FREAK.",
+  "disclaimer": "PokéZest est un projet indépendant, non affilié ni approuvé par The Pokémon Company.",
+  "priceNotice": "Prix indicatifs : agrégats par produit (Cardmarket en EUR, TCGplayer en USD) relayés par TCGdex, non spécifiques à une langue ni à un état de carte. La courbe de marché demande au moins deux relevés réels, à des jours différents.",
+  "languages": {
+    "fr": {
+      "index": "fr/index.37aff0414c4f.json",
+      "sets": 188,
+      "cards": 20233,
+      "cardsDetailed": 20233,
+      "cardsExpectedBySets": 20519,
+      "pricedCards": 19809,
+      "listCoverage": 0.9861,
+      "detailCoverage": 1
+    },
+    "en": {
+      "index": "en/index.ed441b475cd4.json",
+      "sets": 206,
+      "cards": 21439,
+      "cardsDetailed": 21439,
+      "cardsExpectedBySets": 21667,
+      "pricedCards": 20976,
+      "listCoverage": 0.9895,
+      "detailCoverage": 1
+    },
+    "ja": {
+      "index": "ja/index.8e8998d9a93d.json",
+      "sets": 204,
+      "cards": 13361,
+      "cardsDetailed": 13361,
+      "cardsExpectedBySets": 19272,
+      "pricedCards": 11020,
+      "listCoverage": 0.6933,
+      "detailCoverage": 1
+    },
+    "zh-tw": {
+      "index": "zh-tw/index.561f2e7f5911.json",
+      "sets": 98,
+      "cards": 7436,
+      "cardsDetailed": 7436,
+      "cardsExpectedBySets": 8980,
+      "pricedCards": 4084,
+      "listCoverage": 0.8281,
+      "detailCoverage": 1
+    },
+    "zh-cn": {
+      "index": "zh-cn/index.0043f828243b.json",
+      "sets": 56,
+      "cards": 877,
+      "cardsDetailed": 877,
+      "cardsExpectedBySets": 6835,
+      "pricedCards": 828,
+      "listCoverage": 0.1283,
+      "detailCoverage": 1
+    },
+    "ko": {
+      "index": "ko/index.4bb7145d31f1.json",
+      "sets": 95,
+      "cards": 239,
+      "cardsDetailed": 239,
+      "cardsExpectedBySets": 7931,
+      "pricedCards": 239,
+      "listCoverage": 0.0301,
+      "detailCoverage": 1
+    },
+    "es": {
+      "index": "es/index.29307b01b2f9.json",
+      "sets": 149,
+      "cards": 15864,
+      "cardsDetailed": 0,
+      "cardsExpectedBySets": 17469,
+      "pricedCards": 15757,
+      "listCoverage": 0.9081,
+      "detailCoverage": 0
+    },
+    "pt": {
+      "index": "pt/index.0e7ff26b98c5.json",
+      "sets": 115,
+      "cards": 14196,
+      "cardsDetailed": 0,
+      "cardsExpectedBySets": 16301,
+      "pricedCards": 14125,
+      "listCoverage": 0.8709,
+      "detailCoverage": 0
+    },
+    "it": {
+      "index": "it/index.ba8c9c9d3abf.json",
+      "sets": 183,
+      "cards": 14647,
+      "cardsDetailed": 0,
+      "cardsExpectedBySets": 19987,
+      "pricedCards": 14560,
+      "listCoverage": 0.7328,
+      "detailCoverage": 0
+    },
+    "de": {
+      "index": "de/index.726630e9dd89.json",
+      "sets": 155,
+      "cards": 19653,
+      "cardsDetailed": 0,
+      "cardsExpectedBySets": 19870,
+      "pricedCards": 19333,
+      "listCoverage": 0.9891,
+      "detailCoverage": 0
+    },
+    "th": {
+      "index": "th/index.4648a08d7295.json",
+      "sets": 72,
+      "cards": 2921,
+      "cardsDetailed": 0,
+      "cardsExpectedBySets": 7569,
+      "pricedCards": 2042,
+      "listCoverage": 0.3859,
+      "detailCoverage": 0
+    },
+    "id": {
+      "index": "id/index.11619d64f691.json",
+      "sets": 70,
+      "cards": 2788,
+      "cardsDetailed": 0,
+      "cardsExpectedBySets": 7808,
+      "pricedCards": 1129,
+      "listCoverage": 0.3571,
+      "detailCoverage": 0
+    }
+  },
+  "sealed": "sealed/sealed.cc239f2c156f.json.gz"
+}
